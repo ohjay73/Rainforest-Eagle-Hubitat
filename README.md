@@ -38,6 +38,7 @@ Protocol is HTTP
 Hostname is your Eagle 300 local IP
 URL = /Rainforest
 Port :39501
+Format:XML RAW
 
 
 No Eagle lockups! The Eagle does not like being polled for data and will lock up if you poll too frequently. The uploader API appears to be a better, more stable option.
