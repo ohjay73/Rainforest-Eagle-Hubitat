@@ -9,6 +9,7 @@ EagleTopShadow_25p-web-e1508790554722
 
 Code
 
+Based off the below driver code. 
 hubitat/rainforest-eagle.driver.groovy at master · augoisms/hubitat · GitHub
 
 Also available on Hubitat Package Manager.
